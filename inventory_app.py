@@ -8,6 +8,9 @@ STOCK = {}
 RESERVATIONS = {}
 IDEMPOTENCY = {}
 USERS = {}
+@app.get("/")
+def root():
+    return {"status": "ok", "docs": "/docs"}
 
 class EvalSetupPayload(BaseModel):
     store_id: str
